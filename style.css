@@ -1,0 +1,88 @@
+     /* تنسيق عام بروح إسلامية */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #f4f7f6; /* لون فاتح وهادئ */
+            color: #2c3e50;
+        }
+
+        /* الهيدر - لون أخضر إسلامي هادئ */
+        header {
+            background-color: #2d5a27; 
+            color: white;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1 { margin: 0; font-size: 1.8em; }
+        header p { margin: 10px 0 0; opacity: 0.9; }
+
+        /* الجزء الرئيسي */
+        main {
+            flex: 1;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .quran-list {
+            width: 100%;
+            max-width: 700px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            overflow: hidden;
+            
+        }
+
+        .sura-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .sura-item:hover {
+            background: #f9f9f9;
+        }
+
+        .sura-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .sura-number {
+            background: #2d5a27;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        audio {
+            height: 35px;
+            width: 250px;
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: #e2e8e6;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #555;
+            border-top: 1px solid #d1d1d1;
+        }
+    
